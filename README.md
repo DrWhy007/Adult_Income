@@ -21,7 +21,7 @@ Pour exécuter ce projet, suivez ces étapes :
 
 1.  **Clonez le dépôt :**
     ```bash
-    git clone [https://github.com/DrWhy007/Adult_Income.git](https://github.com/DrWhy007/Adult_Income.git)
+    git clone https://github.com/DrWhy007/Adult_Income.git
     cd Adult_Income
     ```
 
@@ -50,4 +50,5 @@ Ces observations initiales constituent une base solide pour des analyses plus po
 
 -   Python 3
 -   Pandas
+
 -   Matplotlib
